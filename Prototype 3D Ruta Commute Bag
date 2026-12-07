@@ -1,0 +1,6 @@
+cd ruta-bag-3d
+git init -b main
+git add .
+git commit -m "Prototype 3D RUTA Commute Bag"
+git remote add origin https://github.com/adeliaf19/ruta-commute-bag-3d.git
+git push -u origin main
